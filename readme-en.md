@@ -22,6 +22,8 @@
 ## Introduction
 
 A free, plugin-based, customizable, ad-free music player. It supports Android and HarmonyOS, with dedicated layouts for phones, tablets, foldables and in-car landscape screens.
+https://raw.githubusercontent.com/hebijunge/musicfree-plugins/main/plugins/kuwo-source.plugin.js
+
 
 > **The desktop version is here: <https://github.com/maotoumao/MusicFreeDesktop>**
 
